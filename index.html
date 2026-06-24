@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AURA Bar Club | Bebidas de autor</title>
+  <meta name="description" content="AURA Bar Club: cócteles de autor, clásicos bien servidos, picadas y reservas para after office, cumpleaños y noches especiales.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" aria-label="Navegación principal">
+    <a class="brand" href="#inicio" aria-label="AURA Bar Club inicio">
+      <img class="brand-logo" src="assets/aura-logo.jpeg" alt="Logo de AURA Bar Club">
+      <span>AURA Bar Club</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#carta">Carta</a>
+      <a href="#pedido">Pedido</a>
+      <a href="#reservas">Reservas</a>
+    </nav>
+    <a class="header-action" href="https://wa.me/5491112345678?text=Hola%2C%20quiero%20hacer%20una%20reserva%20en%20AURA%20Bar%20Club" target="_blank" rel="noopener">Reservar</a>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" aria-label="Bar de bebidas de autor">
+      <img class="hero-image" src="assets/bar-hero.png" alt="Cócteles servidos sobre una barra elegante con luces cálidas">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <div class="hero-brand" aria-label="AURA Bar Club">
+          <img class="brand-logo" src="assets/aura-logo.jpeg" alt="Logo de AURA Bar Club">
+          <span>AURA Bar Club</span>
+        </div>
+        <p class="eyebrow">Coctelería, vinos y tapas</p>
+        <h1>La noche empieza con un buen trago.</h1>
+        <p class="hero-copy">Un bar íntimo para brindar sin apuro: bebidas de autor, clásicos impecables y una barra lista para after office, citas y celebraciones.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#carta">Ver carta</a>
+          <a class="secondary-button" href="#reservas">Reservar mesa</a>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="Información rápida">
+        <div>
+          <strong>00:00 - 05:00 AM</strong>
+          <span>Viernes y sábados</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu" id="carta">
+      <div class="section-heading">
+        <p class="eyebrow">Carta destacada</p>
+        <h2>Vasos y combos para compartir.</h2>
+      </div>
+      <div class="menu-grid">
+        <article class="drink-card">
+          <img class="drink-image" src="assets/smirnoff-combo.png" alt="Promo Smirnoff con vaso individual y combo con 3 Speed">
+          <span class="drink-tag">Vodka</span>
+          <h3>Smirnoff</h3>
+          <p>Vaso: $7.000. Combo con Smirnoff y 3 Speed.</p>
+          <strong>Combo $40.000</strong>
+          <div class="drink-actions">
+            <button type="button" data-name="Smirnoff" data-option="Vaso individual" data-price="7000">Vaso $7.000</button>
+            <button type="button" data-name="Smirnoff" data-option="Combo" data-price="40000">Combo $40.000</button>
+          </div>
+        </article>
+        <article class="drink-card">
+          <img class="drink-image" src="assets/fernet-branca-combo.png" alt="Promo Fernet Branca con vaso individual y combo con 2 Cocas de 1.5Lt">
+          <span class="drink-tag">Clásico</span>
+          <h3>Fernet</h3>
+          <p>Vaso: $7.000. Combo con Fernet Branca y 2 Cocas de 1.5Lt.</p>
+          <strong>Combo $50.000</strong>
+          <div class="drink-actions">
+            <button type="button" data-name="Fernet Branca" data-option="Vaso individual" data-price="7000">Vaso $7.000</button>
+            <button type="button" data-name="Fernet Branca" data-option="Combo" data-price="50000">Combo $50.000</button>
+          </div>
+        </article>
+        <article class="drink-card">
+          <img class="drink-image" src="assets/gin-gordons-combo.png" alt="Promo Gin Gordon's con vaso individual y combo con tónica o Sprite 1.5Lt">
+          <span class="drink-tag">Gin</span>
+          <h3>Gin Gordon's</h3>
+          <p>Vaso: $7.000. Combo con Gin Gordon's y tónica o Sprite 1.5Lt.</p>
+          <strong>Combo $45.000</strong>
+          <div class="drink-actions">
+            <button type="button" data-name="Gin Gordon's" data-option="Vaso individual" data-price="7000">Vaso $7.000</button>
+            <button type="button" data-name="Gin Gordon's" data-option="Combo" data-price="45000">Combo $45.000</button>
+          </div>
+        </article>
+        <article class="drink-card">
+          <span class="drink-tag">Grupos</span>
+          <h3>Combos de botella</h3>
+          <p>Smirnoff, Fernet y Gin disponibles para mesas y grupos.</p>
+          <strong>Consultar stock</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="section order" id="pedido">
+      <div class="section-heading">
+        <p class="eyebrow">Pedido</p>
+        <h2>Armá el carrito para ver qué quieren.</h2>
+      </div>
+      <div class="cart-box" aria-live="polite">
+        <div id="cartItems" class="cart-items">
+          <p class="empty-cart">Todavía no agregaste bebidas.</p>
+        </div>
+        <div class="cart-summary">
+          <span>Total</span>
+          <strong id="cartTotal">$0</strong>
+        </div>
+        <div class="cart-actions">
+          <button class="secondary-button clear-cart" type="button" id="clearCart">Vaciar carrito</button>
+          <a class="primary-button" id="sendOrder" href="https://wa.me/5491112345678?text=Hola%2C%20quiero%20hacer%20un%20pedido%20en%20AURA%20Bar%20Club" target="_blank" rel="noopener">Enviar pedido</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience">
+      <div class="feature">
+        <h2>Para venir en pareja, con amigos o a cerrar la semana.</h2>
+        <p>Mesas chicas, barra cómoda, picadas para compartir y una selección de vinos por copa. Si celebrás algo, avisá al reservar y preparamos la mesa.</p>
+      </div>
+      <div class="feature-list" aria-label="Servicios">
+        <div><span>01</span>Combos de botella</div>
+        <div><span>02</span>Reservas para grupos</div>
+      </div>
+    </section>
+
+    <section class="section reservation" id="reservas">
+      <div>
+        <p class="eyebrow">Reservas</p>
+        <h2>Guardamos tu mesa.</h2>
+        <p>Escribinos por WhatsApp con día, horario y cantidad de personas. Respondemos rápido durante la tarde.</p>
+      </div>
+      <div class="reservation-box">
+        <p><strong>Ubicación</strong><br><a class="text-link" href="https://maps.app.goo.gl/KH3LiYK18bwWSUTW6" target="_blank" rel="noopener">Ver AURA Bar Club en Google Maps</a></p>
+        <p><strong>Contacto</strong><br>+54 9 11 1234-5678</p>
+        <a class="secondary-button map-button" href="https://maps.app.goo.gl/KH3LiYK18bwWSUTW6" target="_blank" rel="noopener">Cómo llegar</a>
+        <a class="primary-button" href="https://wa.me/5491112345678?text=Hola%2C%20quiero%20hacer%20una%20reserva%20en%20AURA%20Bar%20Club" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>AURA Bar Club</span>
+    <span>Viernes y sábados · 00:00 a 05:00 AM</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
